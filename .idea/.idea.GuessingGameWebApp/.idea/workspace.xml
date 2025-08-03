@@ -10,223 +10,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="506bd57e-7fee-4eb9-a2bd-a11256add396" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/HelloWorld/Views/_ViewImports.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.AssemblyInfoInputs.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.assets.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HelloWorld/obj/project.nuget.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HelloWorld/obj/project.packagespec.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HelloWorld/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/HelloWorld/obj/rider.project.restore.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/indexLayout.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/projectSettingsUpdater.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication1.AssemblyInfoInputs.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication1.csproj.CoreCompileInputs.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication1.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication1.exe" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication1.pdb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication11.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication11.pdb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication12.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/WebApplication13.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/apphost.exe" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_3_2025_7_06_PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp.sln" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorldMVC.sln" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Controllers/HomeController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/Controllers/HomeController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/GuessingGameWebApp.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/HelloWorld.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Models/GuessingGame.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Models/HelloWorldModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/Models/HelloWorldModel.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Properties/launchSettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/Properties/launchSettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Views/Home/Display.cshtml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Views/Home/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/Views/Home/Index.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/Views/_ViewImports.cshtml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/appsettings.Development.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/appsettings.Development.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/appsettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/GuessingGameWebApp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/HelloWorld.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/GuessingGameWebApp.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/HelloWorld.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/WebApplication1.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/WebApplication1.deps.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/WebApplication1.exe" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/WebApplication1.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/WebApplication1.runtimeconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/WebApplication1.runtimeconfig.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/WebApplication1.staticwebassets.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/WebApplication1.staticwebassets.endpoints.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/WebApplication1.staticwebassets.runtime.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/WebApplication1.staticwebassets.runtime.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/appsettings.Development.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/appsettings.Development.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/bin/Debug/net9.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/bin/Debug/net9.0/appsettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/.NETCoreApp,Version=v9.0.AssemblyAttributes.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/.NETCoreApp,Version=v9.0.AssemblyAttributes.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.AssemblyInfoInputs.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.GlobalUsings.g.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.GlobalUsings.g.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.RazorAssemblyInfo.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.RazorAssemblyInfo.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.RazorAssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/GuessingGameWebApp.RazorAssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.assets.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.GlobalUsings.g.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.GlobalUsings.g.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.MvcApplicationPartsAssemblyInfo.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.MvcApplicationPartsAssemblyInfo.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.RazorAssemblyInfo.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.RazorAssemblyInfo.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.RazorAssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.RazorAssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.csproj.FileListAbsolute.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.genruntimeconfig.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.genruntimeconfig.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/WebApplication1.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/WebApplication1.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/019yz3ojn6-ltid2c489k.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/019yz3ojn6-ltid2c489k.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/03f6gdrpmq-tmc1g35s3z.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/03f6gdrpmq-tmc1g35s3z.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/0o42b2g814-cosvhxvwiu.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/0o42b2g814-cosvhxvwiu.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/19w17uh790-t1cqhe9u97.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/19w17uh790-t1cqhe9u97.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/1d45i4jnax-u9q1upor1n.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/1d45i4jnax-u9q1upor1n.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/1dbtq5xxx4-v0zj4ognzu.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/1dbtq5xxx4-v0zj4ognzu.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/1k3b7g2st6-d6nrnj6jjx.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/1k3b7g2st6-d6nrnj6jjx.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/2qyufrochm-jd9uben2k1.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/2qyufrochm-jd9uben2k1.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/3vcl8mu3ac-zub09dkrxp.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/3vcl8mu3ac-zub09dkrxp.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/4wv2vfd634-gye83jo8yx.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/4wv2vfd634-gye83jo8yx.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/6z9gq5hhul-ee0r1s7dh0.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/6z9gq5hhul-ee0r1s7dh0.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/84er2wu9dc-m9qm4tazc0.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/84er2wu9dc-m9qm4tazc0.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/8gyiizm30s-ausgxo2sd3.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/8gyiizm30s-ausgxo2sd3.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/8q27mebpdv-43atpzeawx.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/8q27mebpdv-43atpzeawx.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/9cuoy2kfs0-xtxxf3hu2r.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/9cuoy2kfs0-xtxxf3hu2r.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/9vrkph75uu-d4r6k3f320.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/9vrkph75uu-d4r6k3f320.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/a215y03rvq-qesaa3a1fm.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/a215y03rvq-qesaa3a1fm.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/b8h80mpqvt-48y08845bh.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/b8h80mpqvt-48y08845bh.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/byanloesg0-q9ht133ko3.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/byanloesg0-q9ht133ko3.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/c0flqbh7jd-aexeepp0ev.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/c0flqbh7jd-aexeepp0ev.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/c2c1yxbmrg-wl58j5mj3v.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/c2c1yxbmrg-wl58j5mj3v.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/cqxxp6mh6s-mlv21k5csn.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/cqxxp6mh6s-mlv21k5csn.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/cywyta7z3y-c63t5i9ira.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/cywyta7z3y-c63t5i9ira.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/dmrdq0yu68-0j3bgjxly4.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/dmrdq0yu68-0j3bgjxly4.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/dn1423ojao-pj5nd1wqec.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/dn1423ojao-pj5nd1wqec.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ee17hrt33b-4094rpi4f9.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ee17hrt33b-4094rpi4f9.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/fic9gxn2mp-83jwlth58m.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/fic9gxn2mp-83jwlth58m.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/fle8gijxpn-fsbi9cje9m.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/fle8gijxpn-fsbi9cje9m.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/fymagkd8sm-6pdc2jztkx.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/fymagkd8sm-6pdc2jztkx.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/hpm0ws0t6t-worgj0nhwm.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/hpm0ws0t6t-worgj0nhwm.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/igemxyk2qm-9vr69e8ynj.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/igemxyk2qm-9vr69e8ynj.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ikncwkxbxm-j5mq2jizvt.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ikncwkxbxm-j5mq2jizvt.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ikqbg9q10o-ynyaa8k90p.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ikqbg9q10o-ynyaa8k90p.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ixpe6lrf0h-61n19gt1b8.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ixpe6lrf0h-61n19gt1b8.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ja8fqrm8jy-r4e9w2rdcm.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ja8fqrm8jy-r4e9w2rdcm.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/jat30n7i32-hrwsygsryq.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/jat30n7i32-hrwsygsryq.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/jea6umhs6z-4d85u1mtcx.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/jea6umhs6z-4d85u1mtcx.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ng36anrl9o-hd3gran6i8.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ng36anrl9o-hd3gran6i8.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/nm9g14axri-xvp3kq03qx.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/nm9g14axri-xvp3kq03qx.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/nxr65fp6ju-c2jlpeoesf.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/nxr65fp6ju-c2jlpeoesf.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/o5bvkoqpwu-h1s4sie4z3.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/o5bvkoqpwu-h1s4sie4z3.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/o616lg12vu-rxsg74s51o.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/o616lg12vu-rxsg74s51o.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/qc2js6kczy-356vix0kms.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/qc2js6kczy-356vix0kms.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/qjngrmrkam-x0q3zqp4vz.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/qjngrmrkam-x0q3zqp4vz.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/qp4fg9dus5-fvhpjtyr6v.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/qp4fg9dus5-fvhpjtyr6v.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/qvcz9cxlw7-nvvlpmu67g.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/qvcz9cxlw7-nvvlpmu67g.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/rmjmro5sku-22vffe00uq.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/rmjmro5sku-22vffe00uq.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/ru401ckino-y7v9cxd14o.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/ru401ckino-y7v9cxd14o.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/rz7zkju6cf-03hjc8e09r.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/rz7zkju6cf-03hjc8e09r.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/sfr9826l73-b9sayid5wm.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/sfr9826l73-b9sayid5wm.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/tjlucbxuv0-87fc7y1x7t.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/tjlucbxuv0-87fc7y1x7t.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/uclpxe38th-jjsuc0puko.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/uclpxe38th-jjsuc0puko.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/vds0grvm57-sejl45xvog.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/vds0grvm57-sejl45xvog.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/vpxwt0ikd2-kbrnm935zg.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/vpxwt0ikd2-kbrnm935zg.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/wjzdzii2te-ttgo8qnofa.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/wjzdzii2te-ttgo8qnofa.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/wryiew6yrs-gk0pw8i4co.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/wryiew6yrs-gk0pw8i4co.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/x0l4wjud04-c2oey78nd0.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/x0l4wjud04-c2oey78nd0.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/xea8x15nsi-8vyfqsqgz1.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/xea8x15nsi-8vyfqsqgz1.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/z068dedv35-mrlpezrjn3.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/z068dedv35-mrlpezrjn3.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/zomefxqwxo-keugtjm085.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/zomefxqwxo-keugtjm085.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/zpqfy2c4zi-iovd86k7lj.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/zpqfy2c4zi-iovd86k7lj.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/compressed/zxs9ktsksh-ft3s53vfgj.gz" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/compressed/zxs9ktsksh-ft3s53vfgj.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/ref/WebApplication1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/ref/WebApplication1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/refint/WebApplication1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/refint/WebApplication1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/scopedcss/bundle/WebApplication1.styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/scopedcss/bundle/WebApplication1.styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets.build.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets.build.endpoints.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets.build.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets.build.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets.development.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets.development.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets.pack.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets.pack.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets/msbuild.WebApplication1.Microsoft.AspNetCore.StaticWebAssetEndpoints.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets/msbuild.WebApplication1.Microsoft.AspNetCore.StaticWebAssetEndpoints.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets/msbuild.WebApplication1.Microsoft.AspNetCore.StaticWebAssets.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets/msbuild.WebApplication1.Microsoft.AspNetCore.StaticWebAssets.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets/msbuild.build.WebApplication1.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets/msbuild.build.WebApplication1.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.WebApplication1.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.WebApplication1.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.WebApplication1.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.WebApplication1.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/GuessingGameWebApp.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/GuessingGameWebApp.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/GuessingGameWebApp.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/GuessingGameWebApp.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/GuessingGameWebApp.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/GuessingGameWebApp.csproj.nuget.g.targets" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/WebApplication1.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/WebApplication1.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/WebApplication1.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/WebApplication1.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/WebApplication1.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/WebApplication1.csproj.nuget.g.targets" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/project.nuget.cache" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/project.packagespec.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/rider.project.model.nuget.info" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/obj/rider.project.restore.info" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/css/site.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/css/site.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/favicon.ico" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/favicon.ico" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/js/site.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/js/site.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/LICENSE" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation/LICENSE.md" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation/LICENSE.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation/dist/additional-methods.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation/dist/additional-methods.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation/dist/additional-methods.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation/dist/additional-methods.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation/dist/jquery.validate.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation/dist/jquery.validate.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/LICENSE.txt" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/LICENSE.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/dist/jquery.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/dist/jquery.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/dist/jquery.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/dist/jquery.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/dist/jquery.min.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/dist/jquery.min.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/dist/jquery.slim.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/dist/jquery.slim.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/dist/jquery.slim.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/dist/jquery.slim.min.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GuessingGameWebApp/wwwroot/lib/jquery/dist/jquery.slim.min.map" beforeDir="false" afterPath="$PROJECT_DIR$/HelloWorld/wwwroot/lib/jquery/dist/jquery.slim.min.map" afterDir="false" />
-    </list>
+    <list default="true" id="506bd57e-7fee-4eb9-a2bd-a11256add396" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -267,6 +51,9 @@
     <setting file="file://$PROJECT_DIR$/HelloWorld/Program.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="Toolset" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 8
@@ -279,22 +66,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;.NET Launch Settings Profile.WebApplication1: http.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Launch Settings Profile.WebApplication1: https.executor&quot;: &quot;Run&quot;,
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    ".NET Launch Settings Profile.WebApplication1: http.executor": "Run",
+    ".NET Launch Settings Profile.WebApplication1: https.executor": "Run",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "last_opened_file_path": "C:/Users/jvanl/RiderProjects/HelloWorld",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected=".NET Launch Settings Profile.WebApplication1: http">
     <configuration name="GuessingGameWebApp: http" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/HelloWorld/HelloWorld.csproj" />

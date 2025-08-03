@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jvanl\\RiderProjects\\GuessingGameWebApp\\HelloWorld\\HelloWorld.csproj",
+      "projectUniqueName": "C:\\Users\\jvanl\\RiderProjects\\HelloWorld\\HelloWorld\\HelloWorld.csproj",
       "projectName": "HelloWorld",
-      "projectPath": "C:\\Users\\jvanl\\RiderProjects\\GuessingGameWebApp\\HelloWorld\\HelloWorld.csproj",
+      "projectPath": "C:\\Users\\jvanl\\RiderProjects\\HelloWorld\\HelloWorld\\HelloWorld.csproj",
       "packagesPath": "C:\\Users\\jvanl\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jvanl\\RiderProjects\\GuessingGameWebApp\\HelloWorld\\obj\\",
+      "outputPath": "C:\\Users\\jvanl\\RiderProjects\\HelloWorld\\HelloWorld\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jvanl\\AppData\\Roaming\\NuGet\\NuGet.Config"

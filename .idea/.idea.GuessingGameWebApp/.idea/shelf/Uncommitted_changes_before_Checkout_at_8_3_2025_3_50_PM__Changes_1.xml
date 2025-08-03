@@ -1,0 +1,19 @@
+<changelist name="Uncommitted_changes_before_Checkout_at_8_3_2025_3_50_PM_[Changes]1" date="1754250666352" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_8_3_2025_3_50_PM_[Changes]1/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Checkout at 8/3/2025 3:50 PM [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.AssemblyInfoInputs.cache" />
+    <option name="AFTER_PATH" value="GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.AssemblyInfoInputs.cache" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_8_3_2025_3_50_PM_[Changes]1/GuessingGameWebApp.AssemblyInfoInputs.cache" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="GuessingGameWebApp/obj/project.nuget.cache" />
+    <option name="AFTER_PATH" value="GuessingGameWebApp/obj/project.nuget.cache" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_8_3_2025_3_50_PM_[Changes]1/project.nuget.cache" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.assets.cache" />
+    <option name="AFTER_PATH" value="GuessingGameWebApp/obj/Debug/net9.0/GuessingGameWebApp.assets.cache" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/.idea.GuessingGameWebApp/.idea/shelf/Uncommitted_changes_before_Checkout_at_8_3_2025_3_50_PM_[Changes]1/GuessingGameWebApp.assets.cache" />
+  </binary>
+</changelist>
